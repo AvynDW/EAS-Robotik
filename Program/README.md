@@ -54,8 +54,8 @@ Firmware memakai GPIO kiri `22/23/21` dan kanan `17/18/16` (IN1/IN2/PWM). Level 
 Dari folder `Program` dengan `$py` seperti di atas, jalankan:
 
 ```powershell
-& $py -I -B .\evaluasi_fingers.py --dataset ..\Dataset --hasil ..\HasilUlang
-& $py -I -B .\evaluasi_fingers.py --dataset ..\Dataset --margin 32 --hasil ..\HasilUlang\margin32
+& $py -I -B .\evaluasi_fingers.py --dataset .\Dataset --hasil .\HasilUlang
+& $py -I -B .\evaluasi_fingers.py --dataset .\Dataset --margin 32 --hasil .\HasilUlang\margin32
 & $py -I -B .\uji_kombinasi.py
 ```
 

@@ -83,8 +83,8 @@ def ringkas(rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--dataset', type=Path, default=ROOT.parent / 'Dataset')
-    parser.add_argument('--hasil', type=Path, default=ROOT.parent / 'Hasil')
+    parser.add_argument('--dataset', type=Path, default=ROOT / 'Dataset')
+    parser.add_argument('--hasil', type=Path, default=ROOT / 'Hasil')
     parser.add_argument('--margin', type=int, choices=(0, 32), default=0)
     args = parser.parse_args()
     args.hasil.mkdir(exist_ok=False, parents=True)
