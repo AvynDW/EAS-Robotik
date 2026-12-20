@@ -1,0 +1,4 @@
+mediapipe==0.10.32
+numpy==2.4.6
+opencv-contrib-python==5.1.0.95
+pyserial==3.5
